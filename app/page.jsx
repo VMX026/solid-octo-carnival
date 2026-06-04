@@ -203,7 +203,7 @@ const content = {
     },
   ],
   contact: {
-    phone: "+971 4 123 4567",
+    phone: "+9715 2385 1403",
     email: "hello@teamhustlers.ae",
     address: "Business Bay, Dubai, United Arab Emirates",
     hours: "Mon - Sat: 9:00 AM - 7:00 PM GST",
